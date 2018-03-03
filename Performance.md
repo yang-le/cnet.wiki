@@ -1,4 +1,7 @@
-I have done some performance test using MNIST data set on my ASUS X55V laptop, which has an Intel® Core™ i3-2370M CPU @ 2.40GHz × 4, a nVidia GeForce 610M/PCIe/SSE2, and a 3.7 GiB RAM.
+I have done some performance test using MNIST data set on my ASUS X55V laptop, which have
+- Intel® Core™ i3-2370M CPU @ 2.40GHz × 4
+- nVidia GeForce 610M/PCIe/SSE2
+- 3.7 GiB RAM.
 
 The net structure is as below:
 
@@ -31,6 +34,11 @@ The net structure is as below:
 And here is the per batch performance with batch size = 600:
 
 
-configuration | time (s) 
-----|------
-CUDA | 15  
+|configuration|time (s)|
+|-------------|--------|
+|openmp@cpu|53|
+|clblas@gpu|28|
+|@cpu|25|
+|clblast@gpu|23|
+|openblas@cpu|21|
+|cublas@gpu|15|
