@@ -36,9 +36,9 @@ And here is the per batch performance with batch size = 600:
 
 |configuration|time (s)|
 |-------------|--------|
-|openmp@cpu|53|
 |clblas@gpu|28|
-|@cpu|25|
 |clblast@gpu|23|
-|openblas@cpu|21|
+|@cpu|22|
+|openmp@cpu|15|
 |cublas@gpu|15|
+|openblas@cpu|12|
